@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+data/*.db
+assets/generated/
+assets/uploads/*
+!assets/uploads/.gitkeep
+models/*.glb
+models/*.gltf
+dist/
